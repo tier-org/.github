@@ -1,8 +1,6 @@
-<div align="center">
-  <img src="https://avatars.githubusercontent.com/u/95139794?v=4" width="128" alt="Tier logo">
-  <h1>Tier</h1>
-  <p>An open-source peer-to-peer network for encrypted applications.</p>
-</div>
+# Tier
+
+An open-source peer-to-peer network for encrypted applications.
 
 Tier is early-stage software for private, resilient communication between applications and peers.
 
