@@ -2,7 +2,7 @@
 
 An open-source peer-to-peer network for encrypted applications.
 
-Tier is early-stage software for private, resilient communication between applications and peers.
+Tier provides peer discovery and encrypted communication for peer-to-peer applications.
 
 ## What works today
 
